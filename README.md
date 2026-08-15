@@ -50,7 +50,7 @@ I enjoy turning ideas into clean and interactive interfaces using **React, JavaS
 
 A modern social media web application built with React, focused on creating an interactive and responsive user experience.
 
-**Tech:** React • JavaScript • Tailwind CSS
+**Tech:** Html • Css • JavaScript
 
 <p>
   <a href="https://github.com/Hiba-Elhirani/Socialize">
@@ -64,7 +64,7 @@ A modern social media web application built with React, focused on creating an i
 
 A modern web project designed with a clean and user-friendly interface, focused on delivering a smooth browsing experience.
 
-**Tech:** React • JavaScript • Tailwind CSS
+**Tech:**  Html • Css 
 
 <p>
   <a href="https://github.com/Hiba-Elhirani/YummiBook">
