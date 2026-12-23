@@ -2,7 +2,7 @@
 
 ### 💻 Frontend Developer | React & Tailwind CSS
 
-I’m a passionate Frontend Developer from Morocco, focused on building modern, responsive, and user-friendly web experiences.
+I’m a Frontend Developer from Morocco, focused on building modern, responsive, and user-friendly web experiences.
 
 I enjoy turning ideas into clean and interactive interfaces using **React, JavaScript, and Tailwind CSS**.
 
