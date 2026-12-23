@@ -66,7 +66,7 @@ A social media web application focused on creating an interactive and responsive
 
 <p>
   <a href="https://github.com/Hiba-Elhirani/-React-Site-Web-de-vente">
-    View TechShop project
+    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github" alt="View TechShop project"/>
   </a>
 </p>
 
