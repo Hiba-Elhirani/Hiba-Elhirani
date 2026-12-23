@@ -1,10 +1,10 @@
 # Hi, I'm Hiba 👋
 
-### 💻 Frontend Developer | React & Tailwind CSS
+### 💻 Junior Full Stack Developer 
 
-I’m a Frontend Developer from Morocco, focused on building modern, responsive, and user-friendly web experiences.
+I’m a Junior Full Stack Developer from Morocco with a strong interest in building modern, responsive, and user-friendly web applications.
 
-I enjoy turning ideas into clean and interactive interfaces using **React, JavaScript, and Tailwind CSS**.
+My frontend work is built with **React, JavaScript, and Tailwind CSS**, I have basic knowledge of **Python, SQL/MySQL, and MongoDB**, and I’m currently learning **Node.js, Django, and Laravel**.
 
 <p align="left">
   <a href="https://github.com/Hiba-Elhirani">
@@ -20,10 +20,10 @@ I enjoy turning ideas into clean and interactive interfaces using **React, JavaS
 ## 👩‍💻 About Me
 
 * 🎓 Digital Development student
-* 💻 Frontend Developer focused on **React**
+* 💻 Junior Full Stack Developer 
 * 🎨 Passionate about modern UI/UX and responsive design
-* 🌱 Currently improving my React & JavaScript skills
-* 🚀 Interested in Freelancing and AI-powered workflows
+* 🌱 Currently learning **Node.js, Django, and Laravel**
+* 🚀 Interested in freelancing and AI-powered workflows
 * 🇲🇦 Based in Morocco
 
 ---
@@ -36,21 +36,33 @@ I enjoy turning ideas into clean and interactive interfaces using **React, JavaS
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" alt="Frontend technologies"/>
 </p>
 
-### Tools & Technologies
+### Backend & Databases (Basics)
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,wordpress,mysql" alt="Tools and technologies"/>
+  <img src="https://skillicons.dev/icons?i=python,mysql,mongodb" alt="Python, MySQL and MongoDB"/>
+</p>
+
+### Currently Learning
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,django,php,laravel" alt="Node.js, Django, PHP and Laravel"/>
+</p>
+
+### Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,wordpress" alt="Tools"/>
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📱 Socialize
+### 📱 
 
-A modern social media web application built with React, focused on creating an interactive and responsive user experience.
+A social media web application focused on creating an interactive and responsive user experience.
 
-**Tech:** Html • Css • JavaScript
+**Tech:** HTML • CSS • JavaScript
 
 <p>
   <a href="https://github.com/Hiba-Elhirani/Socialize">
@@ -62,9 +74,9 @@ A modern social media web application built with React, focused on creating an i
 
 ### 📚 YummiBook
 
-A modern web project designed with a clean and user-friendly interface, focused on delivering a smooth browsing experience.
+A web project with a clean and user-friendly interface, focused on delivering a smooth browsing experience.
 
-**Tech:**  Html • Css 
+**Tech:** HTML • CSS
 
 <p>
   <a href="https://github.com/Hiba-Elhirani/YummiBook">
@@ -76,42 +88,31 @@ A modern web project designed with a clean and user-friendly interface, focused 
 
 ## 🌱 Currently Learning
 
-```text
-React              ███████████████░░░
-JavaScript         ██████████████░░░░
-Tailwind CSS       ███████████████░░░
-Git & GitHub       ████████████████░░
-AI Workflows       ██████████░░░░░░░░
-```
+* **Node.js:** building server-side applications and APIs
+* **Django / Python:** developing structured web applications
+* **Laravel / PHP:** learning the MVC architecture
+* **React & JavaScript:** strengthening my frontend skills
+* **AI Workflows:** exploring how AI can support development
 
-I'm continuously improving my skills by building real-world projects and exploring modern frontend technologies.
+I am constantly improving my skills and pursuing professional growth by building real-world projects and exploring modern full-stack web technologies.
 
 ---
 
 ## 🎯 My Goals
 
-> Build beautiful interfaces.
-> Write clean and maintainable code.
-> Create real-world projects.
-> Grow as a professional Frontend Developer.
-> Explore the intersection between Frontend Development and AI.
+> Build beautiful interfaces.<br>
+> Write clean and maintainable code.<br>
+> Create real-world full stack projects.<br>
+> Grow as a professional Full Stack Developer.<br>
+> Explore the intersection between web development and AI.
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Hiba-Elhirani&show_icons=true&hide_border=true"
-    height="165"
-    alt="Hiba's GitHub Stats"
-  />
-
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hiba-Elhirani&layout=compact&hide_border=true"
-    height="165"
-    alt="Hiba's Top Languages"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=Hiba-Elhirani&show_icons=true&hide_border=true" height="165" alt="Hiba's GitHub Stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hiba-Elhirani&layout=compact&hide_border=true" height="165" alt="Hiba's Top Languages"/>
 </p>
 
 ---
@@ -132,4 +133,3 @@ I'm continuously improving my skills by building real-world projects and explori
 <p align="center">
   <i>💡 Building the web, one component at a time.</i>
 </p>
-
