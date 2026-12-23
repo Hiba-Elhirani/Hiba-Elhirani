@@ -58,15 +58,15 @@ My frontend work is built with **React, JavaScript, and Tailwind CSS**, I have b
 
 ## 🚀 Featured Projects
 
-### 📱 
+###  TechShop / React-Site-Web-Vente
 
 A social media web application focused on creating an interactive and responsive user experience.
 
-**Tech:** HTML • CSS • JavaScript
+**Tech:** React Js • Tailwind Css • 
 
 <p>
-  <a href="https://github.com/Hiba-Elhirani/Socialize">
-    <img src="https://img.shields.io/badge/View%20Project-181717?style=for-the-badge&logo=github" alt="View Socialize project"/>
+  <a href="https://github.com/Hiba-Elhirani/-React-Site-Web-de-vente">
+    View TechShop project
   </a>
 </p>
 
