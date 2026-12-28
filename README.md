@@ -8,10 +8,10 @@
 
 | I want to… | Project | Made with |
 |:--|:--|:--|
-| 🍲 cook something new | [**YummiBook**](https://github.com/Hiba-Elhirani/YummiBook) | HTML, CSS |
-| 🛒 shop online | [**TechShop**](https://github.com/Hiba-Elhirani/-React-Site-Web-de-vente) | React, Tailwind CSS |
-| ✅ manage my tasks | [**Task Manager**](https://github.com/Hiba-Elhirani/React-Task-Manager-App) | React, CSS 
-| 📸 share with friends | [**Socialize**](https://github.com/Hiba-Elhirani/Socialize) | HTML, CSS, JavaScript |
+| An interactive online cookbook to explore, create, and share delicious recipes. | [**YummiBook**](https://github.com/Hiba-Elhirani/YummiBook) | HTML, CSS |
+| Site web de vente | [**TechShop**](https://github.com/Hiba-Elhirani/-React-Site-Web-de-vente) | React, Tailwind CSS |
+| Application web de gestion des taches. | [**Task Manager**](https://github.com/Hiba-Elhirani/React-Task-Manager-App) | React, CSS 
+| Une application web de réseau social | [**Socialize**](https://github.com/Hiba-Elhirani/Socialize) | HTML, CSS, JavaScript |
 
 ### What I use
 
