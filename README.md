@@ -6,7 +6,7 @@
 
 ### What I’ve built
 
-| I want to… | Project | Made with |
+| Description | Project | Made with |
 |:--|:--|:--|
 | An interactive online cookbook to explore, create, and share delicious recipes. | [**YummiBook**](https://github.com/Hiba-Elhirani/YummiBook) | HTML, CSS |
 | Site web de vente | [**TechShop**](https://github.com/Hiba-Elhirani/-React-Site-Web-de-vente) | React, Tailwind CSS |
